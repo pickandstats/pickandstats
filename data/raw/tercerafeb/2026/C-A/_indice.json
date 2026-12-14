@@ -70,7 +70,7 @@
    "id": "1009170",
    "nombre": "SESE A"
   },
-  "resultado": "*-*",
+  "resultado": "81-52",
   "fecha": "08/12/2026",
   "hora": "18:45"
  },
@@ -1060,7 +1060,7 @@
    "id": "1008788",
    "nombre": "BÀSQUET CALVIÀ"
   },
-  "resultado": "*-*",
+  "resultado": "94-78",
   "fecha": "12/12/2026",
   "hora": "17:45"
  },
@@ -1075,7 +1075,7 @@
    "id": "1008403",
    "nombre": "TENEA-C.B. ESPARREGUERA"
   },
-  "resultado": "*-*",
+  "resultado": "77-73",
   "fecha": "12/12/2026",
   "hora": "18:00"
  },
@@ -1090,7 +1090,7 @@
    "id": "1008680",
    "nombre": "MUSEU DEL CÒMIC CASTELLDEFELS"
   },
-  "resultado": "*-*",
+  "resultado": "70-77",
   "fecha": "12/12/2026",
   "hora": "18:00"
  },
@@ -1105,7 +1105,7 @@
    "id": "1010191",
    "nombre": "C.B. GRANOLLERS"
   },
-  "resultado": "*-*",
+  "resultado": "74-70",
   "fecha": "12/12/2026",
   "hora": "18:30"
  },
@@ -1120,7 +1120,7 @@
    "id": "1009074",
    "nombre": "SHAD MOLLET"
   },
-  "resultado": "*-*",
+  "resultado": "56-74",
   "fecha": "12/12/2026",
   "hora": "19:00"
  },
@@ -1135,7 +1135,7 @@
    "id": "1009062",
    "nombre": "CB QUART FAI BERTI"
   },
-  "resultado": "*-*",
+  "resultado": "106-65",
   "fecha": "12/12/2026",
   "hora": "20:15"
  },
@@ -1150,9 +1150,24 @@
    "id": "1009587",
    "nombre": "EGLOBE TECLA SALA"
   },
-  "resultado": "*-*",
+  "resultado": "82-74",
   "fecha": "13/12/2026",
   "hora": "19:30"
+ },
+ {
+  "jornada": "Jornada 12(20/12/2026)",
+  "id": "2525833",
+  "local": {
+   "id": "1010191",
+   "nombre": "C.B. GRANOLLERS"
+  },
+  "visitante": {
+   "id": "1008789",
+   "nombre": "IMMO SA MARINA CIUTAT D’INCA BASQUET"
+  },
+  "resultado": "*-*",
+  "fecha": "19/12/2026",
+  "hora": "16:30"
  },
  {
   "jornada": "Jornada 12(20/12/2026)",
@@ -1186,21 +1201,6 @@
  },
  {
   "jornada": "Jornada 12(20/12/2026)",
-  "id": "2525833",
-  "local": {
-   "id": "1010191",
-   "nombre": "C.B. GRANOLLERS"
-  },
-  "visitante": {
-   "id": "1008789",
-   "nombre": "IMMO SA MARINA CIUTAT D’INCA BASQUET"
-  },
-  "resultado": "*-*",
-  "fecha": "19/12/2026",
-  "hora": "18:30"
- },
- {
-  "jornada": "Jornada 12(20/12/2026)",
   "id": "2525828",
   "local": {
    "id": "1008948",
@@ -1213,21 +1213,6 @@
   "resultado": "*-*",
   "fecha": "19/12/2026",
   "hora": "19:00"
- },
- {
-  "jornada": "Jornada 12(20/12/2026)",
-  "id": "2525834",
-  "local": {
-   "id": "1009587",
-   "nombre": "EGLOBE TECLA SALA"
-  },
-  "visitante": {
-   "id": "1009154",
-   "nombre": "C.B. CUARTE DE HUERVA"
-  },
-  "resultado": "*-*",
-  "fecha": "20/12/2026",
-  "hora": "18:00"
  },
  {
   "jornada": "Jornada 12(20/12/2026)",
@@ -1246,6 +1231,21 @@
  },
  {
   "jornada": "Jornada 12(20/12/2026)",
+  "id": "2525834",
+  "local": {
+   "id": "1009587",
+   "nombre": "EGLOBE TECLA SALA"
+  },
+  "visitante": {
+   "id": "1009154",
+   "nombre": "C.B. CUARTE DE HUERVA"
+  },
+  "resultado": "*-*",
+  "fecha": "20/12/2026",
+  "hora": "18:30"
+ },
+ {
+  "jornada": "Jornada 12(20/12/2026)",
   "id": "2525831",
   "local": {
    "id": "1009074",
@@ -1261,6 +1261,21 @@
  },
  {
   "jornada": "Jornada 13(10/01/2027)",
+  "id": "2525836",
+  "local": {
+   "id": "1008789",
+   "nombre": "IMMO SA MARINA CIUTAT D’INCA BASQUET"
+  },
+  "visitante": {
+   "id": "1009587",
+   "nombre": "EGLOBE TECLA SALA"
+  },
+  "resultado": "*-*",
+  "fecha": "09/01/2027",
+  "hora": "17:00"
+ },
+ {
+  "jornada": "Jornada 13(10/01/2027)",
   "id": "2525838",
   "local": {
    "id": "1009170",
@@ -1273,21 +1288,6 @@
   "resultado": "*-*",
   "fecha": "09/01/2027",
   "hora": "17:45"
- },
- {
-  "jornada": "Jornada 13(10/01/2027)",
-  "id": "2525836",
-  "local": {
-   "id": "1008789",
-   "nombre": "IMMO SA MARINA CIUTAT D’INCA BASQUET"
-  },
-  "visitante": {
-   "id": "1009587",
-   "nombre": "EGLOBE TECLA SALA"
-  },
-  "resultado": "*-*",
-  "fecha": "09/01/2027",
-  "hora": "18:00"
  },
  {
   "jornada": "Jornada 13(10/01/2027)",
@@ -1362,7 +1362,7 @@
   },
   "resultado": "*-*",
   "fecha": "10/01/2027",
-  "hora": "12:30"
+  "hora": "13:30"
  },
  {
   "jornada": "Jornada 14(17/01/2027)",
@@ -1576,6 +1576,21 @@
  },
  {
   "jornada": "Jornada 16(31/01/2027)",
+  "id": "2525856",
+  "local": {
+   "id": "1008788",
+   "nombre": "BÀSQUET CALVIÀ"
+  },
+  "visitante": {
+   "id": "1008948",
+   "nombre": "FLORANGE U.E.MATARÓ"
+  },
+  "resultado": "*-*",
+  "fecha": "30/01/2027",
+  "hora": "17:30"
+ },
+ {
+  "jornada": "Jornada 16(31/01/2027)",
   "id": "2525861",
   "local": {
    "id": "1009170",
@@ -1588,21 +1603,6 @@
   "resultado": "*-*",
   "fecha": "30/01/2027",
   "hora": "17:45"
- },
- {
-  "jornada": "Jornada 16(31/01/2027)",
-  "id": "2525856",
-  "local": {
-   "id": "1008788",
-   "nombre": "BÀSQUET CALVIÀ"
-  },
-  "visitante": {
-   "id": "1008948",
-   "nombre": "FLORANGE U.E.MATARÓ"
-  },
-  "resultado": "*-*",
-  "fecha": "30/01/2027",
-  "hora": "18:00"
  },
  {
   "jornada": "Jornada 16(31/01/2027)",

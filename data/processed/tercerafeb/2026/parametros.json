@@ -1,19 +1,19 @@
 {
- "minPj": 6,
+ "minPj": 7,
  "srsPestillo": {
   "A-B": false,
-  "A-A": false,
+  "A-A": true,
   "B-A": true,
   "B-B": false,
   "E-B": false,
   "E-A": false,
-  "C-B": false,
+  "C-B": true,
   "C-A": true,
-  "D-B": false,
+  "D-B": true,
   "D-A": false
  },
  "datosHasta": {
-  "jornada": 10,
-  "aplazadosPendientes": 16
+  "jornada": 11,
+  "aplazadosPendientes": 9
  }
 }

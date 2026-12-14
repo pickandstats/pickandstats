@@ -4,73 +4,73 @@
   "equipo": "BUENO ARENAS ALBACETE BASKET",
   "porCuarto": [
    {
-    "pj": 10,
-    "pace": 20.2,
-    "ortg": 94.3,
-    "drtg": 108.1,
+    "pj": 11,
+    "pace": 20.1,
+    "ortg": 91.6,
+    "drtg": 103.3,
+    "ctxFavor": {
+     "contraataque": 2.3,
+     "pintura": 7.8,
+     "segundaOportunidad": 1.5,
+     "banquillo": 6.3
+    },
+    "ctxContra": {
+     "contraataque": 1.6,
+     "pintura": 8.2,
+     "segundaOportunidad": 1.6,
+     "banquillo": 7.4
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 19.5,
+    "ortg": 100.4,
+    "drtg": 112.5,
+    "ctxFavor": {
+     "contraataque": 2.6,
+     "pintura": 8.2,
+     "segundaOportunidad": 1.4,
+     "banquillo": 7.6
+    },
+    "ctxContra": {
+     "contraataque": 1.3,
+     "pintura": 10.7,
+     "segundaOportunidad": 2.2,
+     "banquillo": 10
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 19,
+    "ortg": 99.3,
+    "drtg": 101.9,
+    "ctxFavor": {
+     "contraataque": 1.6,
+     "pintura": 8.5,
+     "segundaOportunidad": 0.9,
+     "banquillo": 9.5
+    },
+    "ctxContra": {
+     "contraataque": 0.6,
+     "pintura": 8.7,
+     "segundaOportunidad": 3.3,
+     "banquillo": 9.4
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 19.7,
+    "ortg": 94.7,
+    "drtg": 109.8,
     "ctxFavor": {
      "contraataque": 2.5,
      "pintura": 8,
-     "segundaOportunidad": 1.5,
-     "banquillo": 6.5
-    },
-    "ctxContra": {
-     "contraataque": 1.8,
-     "pintura": 8.2,
-     "segundaOportunidad": 1.6,
-     "banquillo": 7.7
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 19.3,
-    "ortg": 101.8,
-    "drtg": 108.1,
-    "ctxFavor": {
-     "contraataque": 2.5,
-     "pintura": 8.2,
-     "segundaOportunidad": 1.5,
-     "banquillo": 7.5
-    },
-    "ctxContra": {
-     "contraataque": 1.4,
-     "pintura": 10.4,
-     "segundaOportunidad": 2.4,
-     "banquillo": 8.5
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 18.8,
-    "ortg": 91.7,
-    "drtg": 102.6,
-    "ctxFavor": {
-     "contraataque": 1.6,
-     "pintura": 8.2,
-     "segundaOportunidad": 1,
+     "segundaOportunidad": 0.5,
      "banquillo": 8.4
     },
     "ctxContra": {
-     "contraataque": 0.7,
-     "pintura": 8.4,
-     "segundaOportunidad": 3.6,
-     "banquillo": 9.8
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 19.7,
-    "ortg": 96.9,
-    "drtg": 105.6,
-    "ctxFavor": {
-     "contraataque": 2.7,
-     "pintura": 8.4,
-     "segundaOportunidad": 0.6,
-     "banquillo": 8.1
-    },
-    "ctxContra": {
-     "contraataque": 1.1,
-     "pintura": 7.6,
+     "contraataque": 1,
+     "pintura": 7.5,
      "segundaOportunidad": 2.3,
      "banquillo": 9.4
     }
@@ -82,75 +82,75 @@
   "equipo": "IBEROLEA PALENCIA",
   "porCuarto": [
    {
-    "pj": 10,
+    "pj": 11,
     "pace": 19.4,
-    "ortg": 96.2,
-    "drtg": 98.6,
+    "ortg": 99.6,
+    "drtg": 97.9,
     "ctxFavor": {
-     "contraataque": 1.2,
-     "pintura": 9.2,
+     "contraataque": 1.3,
+     "pintura": 10,
      "segundaOportunidad": 2,
-     "banquillo": 9.8
+     "banquillo": 10.2
     },
     "ctxContra": {
-     "contraataque": 0.9,
-     "pintura": 7.6,
+     "contraataque": 0.8,
+     "pintura": 7.8,
+     "segundaOportunidad": 1.6,
+     "banquillo": 7.1
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 18.8,
+    "ortg": 117,
+    "drtg": 93,
+    "ctxFavor": {
+     "contraataque": 1,
+     "pintura": 8.4,
+     "segundaOportunidad": 2.5,
+     "banquillo": 6.4
+    },
+    "ctxContra": {
+     "contraataque": 0.5,
+     "pintura": 6.5,
      "segundaOportunidad": 1.4,
+     "banquillo": 6.5
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 18.5,
+    "ortg": 115.9,
+    "drtg": 94.2,
+    "ctxFavor": {
+     "contraataque": 0.9,
+     "pintura": 6,
+     "segundaOportunidad": 1.5,
+     "banquillo": 7.9
+    },
+    "ctxContra": {
+     "contraataque": 0.6,
+     "pintura": 8.5,
+     "segundaOportunidad": 1.7,
      "banquillo": 7.5
     }
    },
    {
-    "pj": 10,
-    "pace": 18.7,
-    "ortg": 117.3,
-    "drtg": 98.9,
-    "ctxFavor": {
-     "contraataque": 1.1,
-     "pintura": 8.4,
-     "segundaOportunidad": 2.8,
-     "banquillo": 6
-    },
-    "ctxContra": {
-     "contraataque": 0.4,
-     "pintura": 6.6,
-     "segundaOportunidad": 1.5,
-     "banquillo": 6.9
-    }
-   },
-   {
-    "pj": 10,
+    "pj": 11,
     "pace": 18.6,
-    "ortg": 108.9,
-    "drtg": 96.6,
+    "ortg": 114.7,
+    "drtg": 97.3,
     "ctxFavor": {
-     "contraataque": 0.6,
-     "pintura": 5.2,
-     "segundaOportunidad": 1.6,
-     "banquillo": 7.2
+     "contraataque": 0.9,
+     "pintura": 7.8,
+     "segundaOportunidad": 2.5,
+     "banquillo": 9.2
     },
     "ctxContra": {
      "contraataque": 0.7,
-     "pintura": 8.8,
-     "segundaOportunidad": 1.4,
-     "banquillo": 7.9
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 18.6,
-    "ortg": 117.7,
-    "drtg": 101.6,
-    "ctxFavor": {
-     "contraataque": 1,
-     "pintura": 8,
-     "segundaOportunidad": 2.6,
-     "banquillo": 8.9
-    },
-    "ctxContra": {
-     "contraataque": 0.8,
-     "pintura": 10.6,
+     "pintura": 10.2,
      "segundaOportunidad": 1.6,
-     "banquillo": 8.9
+     "banquillo": 8.3
     }
    }
   ]
@@ -160,75 +160,75 @@
   "equipo": "HLA ALICANTE",
   "porCuarto": [
    {
-    "pj": 9,
-    "pace": 18.7,
-    "ortg": 105.3,
-    "drtg": 114.3,
+    "pj": 10,
+    "pace": 18.5,
+    "ortg": 104.9,
+    "drtg": 110.8,
     "ctxFavor": {
-     "contraataque": 1,
-     "pintura": 8,
-     "segundaOportunidad": 1.8,
-     "banquillo": 9.6
+     "contraataque": 0.9,
+     "pintura": 7.8,
+     "segundaOportunidad": 2.4,
+     "banquillo": 9.1
     },
     "ctxContra": {
      "contraataque": 1.8,
-     "pintura": 8.4,
-     "segundaOportunidad": 2.8,
-     "banquillo": 6.4
-    }
-   },
-   {
-    "pj": 9,
-    "pace": 18.4,
-    "ortg": 124.8,
-    "drtg": 103.3,
-    "ctxFavor": {
-     "contraataque": 1.2,
-     "pintura": 9.1,
-     "segundaOportunidad": 4,
-     "banquillo": 10.4
-    },
-    "ctxContra": {
-     "contraataque": 2.2,
-     "pintura": 7.1,
-     "segundaOportunidad": 1.7,
-     "banquillo": 5.6
-    }
-   },
-   {
-    "pj": 9,
-    "pace": 18.7,
-    "ortg": 112.2,
-    "drtg": 93.9,
-    "ctxFavor": {
-     "contraataque": 1.2,
-     "pintura": 8.7,
-     "segundaOportunidad": 1.8,
-     "banquillo": 9.7
-    },
-    "ctxContra": {
-     "contraataque": 1.8,
-     "pintura": 5.6,
-     "segundaOportunidad": 1,
+     "pintura": 8.2,
+     "segundaOportunidad": 2.5,
      "banquillo": 6
     }
    },
    {
-    "pj": 9,
-    "pace": 19.5,
-    "ortg": 125,
-    "drtg": 110.1,
+    "pj": 10,
+    "pace": 18.1,
+    "ortg": 122.9,
+    "drtg": 102.8,
     "ctxFavor": {
-     "contraataque": 0.4,
-     "pintura": 9.6,
-     "segundaOportunidad": 3.1,
-     "banquillo": 12.7
+     "contraataque": 1.4,
+     "pintura": 8.8,
+     "segundaOportunidad": 3.8,
+     "banquillo": 10.6
     },
     "ctxContra": {
-     "contraataque": 1.7,
-     "pintura": 7.8,
-     "segundaOportunidad": 1,
-     "banquillo": 6.8
+     "contraataque": 2,
+     "pintura": 7.4,
+     "segundaOportunidad": 1.7,
+     "banquillo": 6
+    }
+   },
+   {
+    "pj": 10,
+    "pace": 18.5,
+    "ortg": 107.3,
+    "drtg": 96,
+    "ctxFavor": {
+     "contraataque": 1.1,
+     "pintura": 8.2,
+     "segundaOportunidad": 1.6,
+     "banquillo": 8.8
+    },
+    "ctxContra": {
+     "contraataque": 1.8,
+     "pintura": 5.4,
+     "segundaOportunidad": 0.9,
+     "banquillo": 7.1
+    }
+   },
+   {
+    "pj": 10,
+    "pace": 19.4,
+    "ortg": 124.4,
+    "drtg": 105.6,
+    "ctxFavor": {
+     "contraataque": 0.6,
+     "pintura": 9.4,
+     "segundaOportunidad": 2.8,
+     "banquillo": 12.4
+    },
+    "ctxContra": {
+     "contraataque": 1.5,
+     "pintura": 7.4,
+     "segundaOportunidad": 1.1,
+     "banquillo": 6.1
     }
    }
   ]
@@ -238,75 +238,75 @@
   "equipo": "PARTIZÁN DE FUENLABRADA",
   "porCuarto": [
    {
-    "pj": 10,
-    "pace": 18.4,
-    "ortg": 100.9,
-    "drtg": 104.4,
+    "pj": 11,
+    "pace": 18.5,
+    "ortg": 102.4,
+    "drtg": 103.5,
     "ctxFavor": {
-     "contraataque": 1.3,
-     "pintura": 9.2,
-     "segundaOportunidad": 2.6,
-     "banquillo": 4.9
+     "contraataque": 1.4,
+     "pintura": 10,
+     "segundaOportunidad": 2.4,
+     "banquillo": 4.6
     },
     "ctxContra": {
-     "contraataque": 1.4,
-     "pintura": 8.2,
-     "segundaOportunidad": 1.6,
-     "banquillo": 9.4
+     "contraataque": 1.3,
+     "pintura": 7.8,
+     "segundaOportunidad": 1.7,
+     "banquillo": 9.1
     }
    },
    {
-    "pj": 10,
+    "pj": 11,
+    "pace": 17.2,
+    "ortg": 120.7,
+    "drtg": 124.1,
+    "ctxFavor": {
+     "contraataque": 1.7,
+     "pintura": 11.8,
+     "segundaOportunidad": 3.1,
+     "banquillo": 7.7
+    },
+    "ctxContra": {
+     "contraataque": 0.5,
+     "pintura": 8.4,
+     "segundaOportunidad": 2.9,
+     "banquillo": 7.7
+    }
+   },
+   {
+    "pj": 11,
     "pace": 17.3,
     "ortg": 116.7,
-    "drtg": 122.4,
+    "drtg": 105.9,
     "ctxFavor": {
-     "contraataque": 1.3,
-     "pintura": 11.6,
-     "segundaOportunidad": 3.4,
-     "banquillo": 7.5
-    },
-    "ctxContra": {
-     "contraataque": 0.6,
-     "pintura": 8.6,
-     "segundaOportunidad": 2.9,
-     "banquillo": 6.9
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 17.2,
-    "ortg": 114.2,
-    "drtg": 111.9,
-    "ctxFavor": {
-     "contraataque": 1.4,
-     "pintura": 7,
-     "segundaOportunidad": 1.2,
+     "contraataque": 1.5,
+     "pintura": 7.3,
+     "segundaOportunidad": 1.1,
      "banquillo": 6.2
     },
     "ctxContra": {
-     "contraataque": 1,
-     "pintura": 7.4,
-     "segundaOportunidad": 2.3,
-     "banquillo": 10.9
+     "contraataque": 0.9,
+     "pintura": 6.9,
+     "segundaOportunidad": 2.4,
+     "banquillo": 10.4
     }
    },
    {
-    "pj": 10,
-    "pace": 17.6,
-    "ortg": 107.7,
-    "drtg": 109.3,
+    "pj": 11,
+    "pace": 17.7,
+    "ortg": 106,
+    "drtg": 109.5,
     "ctxFavor": {
      "contraataque": 0.5,
-     "pintura": 6.6,
-     "segundaOportunidad": 1.3,
-     "banquillo": 6.6
+     "pintura": 6.4,
+     "segundaOportunidad": 1.2,
+     "banquillo": 6.4
     },
     "ctxContra": {
-     "contraataque": 0.9,
-     "pintura": 6.6,
-     "segundaOportunidad": 1.2,
-     "banquillo": 10
+     "contraataque": 0.8,
+     "pintura": 6.4,
+     "segundaOportunidad": 1.1,
+     "banquillo": 10.1
     }
    }
   ]
@@ -316,75 +316,75 @@
   "equipo": "PALMER BASKET MALLORCA PALMA",
   "porCuarto": [
    {
-    "pj": 10,
-    "pace": 18.8,
-    "ortg": 117,
-    "drtg": 104.3,
+    "pj": 11,
+    "pace": 18.9,
+    "ortg": 113.4,
+    "drtg": 108.2,
     "ctxFavor": {
-     "contraataque": 2.4,
-     "pintura": 10.8,
-     "segundaOportunidad": 2.7,
-     "banquillo": 7.6
+     "contraataque": 2.2,
+     "pintura": 10.4,
+     "segundaOportunidad": 2.6,
+     "banquillo": 8
     },
     "ctxContra": {
-     "contraataque": 1.4,
-     "pintura": 8.8,
-     "segundaOportunidad": 1,
-     "banquillo": 7.7
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 19.2,
-    "ortg": 103.8,
-    "drtg": 107.5,
-    "ctxFavor": {
-     "contraataque": 1.4,
-     "pintura": 9.2,
-     "segundaOportunidad": 1.9,
-     "banquillo": 5.7
-    },
-    "ctxContra": {
-     "contraataque": 1.8,
-     "pintura": 9.2,
-     "segundaOportunidad": 2.9,
-     "banquillo": 8.6
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 19.4,
-    "ortg": 99.9,
-    "drtg": 113.4,
-    "ctxFavor": {
-     "contraataque": 1.1,
-     "pintura": 9.8,
-     "segundaOportunidad": 2.9,
-     "banquillo": 6.4
-    },
-    "ctxContra": {
-     "contraataque": 1.2,
-     "pintura": 9.4,
-     "segundaOportunidad": 1.5,
+     "contraataque": 1.5,
+     "pintura": 9.5,
+     "segundaOportunidad": 0.9,
      "banquillo": 8.1
     }
    },
    {
-    "pj": 10,
-    "pace": 19,
-    "ortg": 120.1,
-    "drtg": 115.7,
+    "pj": 11,
+    "pace": 19.4,
+    "ortg": 101.6,
+    "drtg": 108.2,
     "ctxFavor": {
-     "contraataque": 1.9,
-     "pintura": 10.6,
-     "segundaOportunidad": 2,
-     "banquillo": 6.3
+     "contraataque": 1.5,
+     "pintura": 9.1,
+     "segundaOportunidad": 2.4,
+     "banquillo": 5.5
     },
     "ctxContra": {
+     "contraataque": 1.6,
+     "pintura": 9.5,
+     "segundaOportunidad": 3,
+     "banquillo": 9.6
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 19.5,
+    "ortg": 101.6,
+    "drtg": 111.4,
+    "ctxFavor": {
      "contraataque": 1.2,
+     "pintura": 9.6,
+     "segundaOportunidad": 2.6,
+     "banquillo": 7.6
+    },
+    "ctxContra": {
+     "contraataque": 1.3,
+     "pintura": 9.1,
+     "segundaOportunidad": 1.9,
+     "banquillo": 7.8
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 19.3,
+    "ortg": 117,
+    "drtg": 113.4,
+    "ctxFavor": {
+     "contraataque": 1.9,
+     "pintura": 10.9,
+     "segundaOportunidad": 2,
+     "banquillo": 6.8
+    },
+    "ctxContra": {
+     "contraataque": 1.1,
      "pintura": 8,
-     "segundaOportunidad": 1.7,
-     "banquillo": 9.3
+     "segundaOportunidad": 1.9,
+     "banquillo": 9
     }
    }
   ]
@@ -394,75 +394,75 @@
   "equipo": "FIBWI MALLORCA BASQUET PALMA",
   "porCuarto": [
    {
-    "pj": 10,
+    "pj": 11,
     "pace": 19.7,
-    "ortg": 98.8,
-    "drtg": 106.2,
+    "ortg": 100.7,
+    "drtg": 106.3,
     "ctxFavor": {
      "contraataque": 2.3,
-     "pintura": 9.2,
-     "segundaOportunidad": 1.9,
+     "pintura": 9.3,
+     "segundaOportunidad": 2.2,
      "banquillo": 8.6
     },
     "ctxContra": {
-     "contraataque": 2.7,
-     "pintura": 10.2,
-     "segundaOportunidad": 1.9,
-     "banquillo": 8.3
+     "contraataque": 2.5,
+     "pintura": 10.5,
+     "segundaOportunidad": 1.7,
+     "banquillo": 8
     }
    },
    {
-    "pj": 10,
-    "pace": 18.2,
-    "ortg": 97.7,
+    "pj": 11,
+    "pace": 17.9,
+    "ortg": 97.4,
     "drtg": 119.2,
     "ctxFavor": {
-     "contraataque": 1.1,
-     "pintura": 10,
-     "segundaOportunidad": 3.5,
-     "banquillo": 5.7
+     "contraataque": 1,
+     "pintura": 9.8,
+     "segundaOportunidad": 3.4,
+     "banquillo": 5.5
     },
     "ctxContra": {
-     "contraataque": 1.8,
-     "pintura": 9.6,
-     "segundaOportunidad": 3.2,
-     "banquillo": 11.4
+     "contraataque": 1.6,
+     "pintura": 10.2,
+     "segundaOportunidad": 2.9,
+     "banquillo": 11.5
     }
    },
    {
-    "pj": 10,
-    "pace": 18.9,
-    "ortg": 96.1,
-    "drtg": 124.5,
+    "pj": 11,
+    "pace": 18.8,
+    "ortg": 95.7,
+    "drtg": 122,
     "ctxFavor": {
      "contraataque": 1.6,
-     "pintura": 6.2,
-     "segundaOportunidad": 0.5,
-     "banquillo": 9.1
+     "pintura": 6.4,
+     "segundaOportunidad": 0.6,
+     "banquillo": 8.9
     },
     "ctxContra": {
-     "contraataque": 0.7,
-     "pintura": 8.6,
-     "segundaOportunidad": 2.8,
-     "banquillo": 8.8
+     "contraataque": 0.6,
+     "pintura": 8.7,
+     "segundaOportunidad": 2.7,
+     "banquillo": 8.6
     }
    },
    {
-    "pj": 10,
-    "pace": 18.9,
-    "ortg": 109.6,
-    "drtg": 111.3,
+    "pj": 11,
+    "pace": 18.8,
+    "ortg": 107.6,
+    "drtg": 112.6,
     "ctxFavor": {
-     "contraataque": 1.2,
-     "pintura": 8.6,
-     "segundaOportunidad": 1.5,
-     "banquillo": 10.2
+     "contraataque": 1.5,
+     "pintura": 8.5,
+     "segundaOportunidad": 1.8,
+     "banquillo": 9.5
     },
     "ctxContra": {
-     "contraataque": 0.8,
-     "pintura": 7.8,
-     "segundaOportunidad": 1.5,
-     "banquillo": 7.8
+     "contraataque": 0.9,
+     "pintura": 7.6,
+     "segundaOportunidad": 1.4,
+     "banquillo": 8
     }
    }
   ]
@@ -472,75 +472,75 @@
   "equipo": "CAJASOL COTO CÓRDOBA",
   "porCuarto": [
    {
-    "pj": 10,
-    "pace": 17.7,
-    "ortg": 99.1,
-    "drtg": 99,
+    "pj": 11,
+    "pace": 17.9,
+    "ortg": 100.6,
+    "drtg": 101.7,
     "ctxFavor": {
-     "contraataque": 0.8,
-     "pintura": 7.4,
+     "contraataque": 0.7,
+     "pintura": 7.3,
+     "segundaOportunidad": 1.4,
+     "banquillo": 6.8
+    },
+    "ctxContra": {
+     "contraataque": 1.5,
+     "pintura": 5.8,
      "segundaOportunidad": 1.5,
-     "banquillo": 6.4
-    },
-    "ctxContra": {
-     "contraataque": 1.7,
-     "pintura": 6,
-     "segundaOportunidad": 1.7,
-     "banquillo": 6.3
+     "banquillo": 6.8
     }
    },
    {
-    "pj": 10,
+    "pj": 11,
     "pace": 18.2,
-    "ortg": 98.2,
-    "drtg": 114.7,
+    "ortg": 100.6,
+    "drtg": 118.3,
     "ctxFavor": {
      "contraataque": 0.3,
-     "pintura": 8.2,
-     "segundaOportunidad": 1.6,
-     "banquillo": 7.5
+     "pintura": 8,
+     "segundaOportunidad": 1.5,
+     "banquillo": 8.4
     },
     "ctxContra": {
      "contraataque": 0.3,
-     "pintura": 7,
+     "pintura": 6.9,
      "segundaOportunidad": 2.5,
-     "banquillo": 8.1
+     "banquillo": 8.4
     }
    },
    {
-    "pj": 10,
-    "pace": 18.5,
-    "ortg": 98,
-    "drtg": 95.7,
+    "pj": 11,
+    "pace": 18.3,
+    "ortg": 102.7,
+    "drtg": 97.9,
     "ctxFavor": {
      "contraataque": 0.5,
-     "pintura": 7.4,
-     "segundaOportunidad": 1.8,
-     "banquillo": 7.8
+     "pintura": 7.6,
+     "segundaOportunidad": 2.3,
+     "banquillo": 7.4
     },
     "ctxContra": {
-     "contraataque": 1.3,
+     "contraataque": 1.2,
      "pintura": 8,
-     "segundaOportunidad": 0.8,
+     "segundaOportunidad": 0.7,
      "banquillo": 7.7
     }
    },
    {
-    "pj": 10,
-    "pace": 18,
-    "ortg": 101,
-    "drtg": 116.4,
+    "pj": 11,
+    "pace": 18.2,
+    "ortg": 100.5,
+    "drtg": 117.1,
     "ctxFavor": {
      "contraataque": 0.3,
-     "pintura": 7.6,
-     "segundaOportunidad": 2.6,
+     "pintura": 7.5,
+     "segundaOportunidad": 2.4,
      "banquillo": 6.9
     },
     "ctxContra": {
-     "contraataque": 0.7,
-     "pintura": 6.6,
-     "segundaOportunidad": 1.4,
-     "banquillo": 9.6
+     "contraataque": 0.6,
+     "pintura": 6.4,
+     "segundaOportunidad": 1.3,
+     "banquillo": 9.5
     }
    }
   ]
@@ -550,75 +550,75 @@
   "equipo": "CAJA RURAL CB ZAMORA",
   "porCuarto": [
    {
-    "pj": 10,
-    "pace": 19.6,
-    "ortg": 106.5,
+    "pj": 11,
+    "pace": 19.7,
+    "ortg": 103.9,
+    "drtg": 101,
+    "ctxFavor": {
+     "contraataque": 1.3,
+     "pintura": 11.5,
+     "segundaOportunidad": 2.7,
+     "banquillo": 9.1
+    },
+    "ctxContra": {
+     "contraataque": 1.7,
+     "pintura": 9.3,
+     "segundaOportunidad": 1.5,
+     "banquillo": 8.6
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 19.1,
+    "ortg": 114,
+    "drtg": 96.8,
+    "ctxFavor": {
+     "contraataque": 1.7,
+     "pintura": 11.3,
+     "segundaOportunidad": 2.6,
+     "banquillo": 11.3
+    },
+    "ctxContra": {
+     "contraataque": 1,
+     "pintura": 8.2,
+     "segundaOportunidad": 2.1,
+     "banquillo": 7.1
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 19.5,
+    "ortg": 89.9,
     "drtg": 102.9,
     "ctxFavor": {
-     "contraataque": 1.4,
-     "pintura": 11.8,
-     "segundaOportunidad": 3,
-     "banquillo": 9.2
-    },
-    "ctxContra": {
-     "contraataque": 1.9,
-     "pintura": 9.2,
-     "segundaOportunidad": 1.7,
-     "banquillo": 8.9
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 18.9,
-    "ortg": 114.5,
-    "drtg": 94.6,
-    "ctxFavor": {
-     "contraataque": 1.4,
-     "pintura": 10.8,
-     "segundaOportunidad": 2.7,
-     "banquillo": 10.9
-    },
-    "ctxContra": {
-     "contraataque": 0.8,
-     "pintura": 8.4,
-     "segundaOportunidad": 2,
-     "banquillo": 7.6
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 19.2,
-    "ortg": 91.4,
-    "drtg": 101.4,
-    "ctxFavor": {
-     "contraataque": 0.6,
+     "contraataque": 0.5,
      "pintura": 8,
-     "segundaOportunidad": 2.7,
-     "banquillo": 5.1
+     "segundaOportunidad": 2.6,
+     "banquillo": 5.4
     },
     "ctxContra": {
      "contraataque": 0.5,
-     "pintura": 7.8,
-     "segundaOportunidad": 2.2,
-     "banquillo": 9.6
+     "pintura": 7.5,
+     "segundaOportunidad": 2,
+     "banquillo": 10
     }
    },
    {
-    "pj": 10,
-    "pace": 19.1,
-    "ortg": 98.1,
-    "drtg": 126.5,
+    "pj": 11,
+    "pace": 19.2,
+    "ortg": 100.4,
+    "drtg": 125.5,
     "ctxFavor": {
-     "contraataque": 0.6,
-     "pintura": 8.6,
-     "segundaOportunidad": 1.4,
-     "banquillo": 9.7
+     "contraataque": 0.5,
+     "pintura": 8.7,
+     "segundaOportunidad": 1.5,
+     "banquillo": 9.3
     },
     "ctxContra": {
-     "contraataque": 0.8,
-     "pintura": 7.8,
-     "segundaOportunidad": 2.3,
-     "banquillo": 10.7
+     "contraataque": 0.7,
+     "pintura": 8,
+     "segundaOportunidad": 2.1,
+     "banquillo": 10.6
     }
    }
   ]
@@ -628,75 +628,75 @@
   "equipo": "COVIRAN GRANADA",
   "porCuarto": [
    {
-    "pj": 10,
-    "pace": 18.8,
-    "ortg": 102.6,
-    "drtg": 104.9,
+    "pj": 11,
+    "pace": 19,
+    "ortg": 98.3,
+    "drtg": 101.1,
     "ctxFavor": {
      "contraataque": 0.4,
-     "pintura": 9.8,
-     "segundaOportunidad": 2.8,
-     "banquillo": 9.4
+     "pintura": 9.6,
+     "segundaOportunidad": 2.7,
+     "banquillo": 8.9
     },
     "ctxContra": {
-     "contraataque": 0.6,
-     "pintura": 10,
+     "contraataque": 0.5,
+     "pintura": 9.6,
      "segundaOportunidad": 2.5,
-     "banquillo": 8.9
+     "banquillo": 8.5
     }
    },
    {
-    "pj": 10,
-    "pace": 19,
-    "ortg": 102.9,
-    "drtg": 102.9,
+    "pj": 11,
+    "pace": 19.1,
+    "ortg": 108,
+    "drtg": 101.3,
     "ctxFavor": {
      "contraataque": 0,
-     "pintura": 7.6,
-     "segundaOportunidad": 2.1,
-     "banquillo": 7.1
+     "pintura": 8.2,
+     "segundaOportunidad": 1.9,
+     "banquillo": 8.7
     },
     "ctxContra": {
-     "contraataque": 0.2,
-     "pintura": 8.8,
-     "segundaOportunidad": 3.2,
+     "contraataque": 0.5,
+     "pintura": 8.7,
+     "segundaOportunidad": 2.9,
      "banquillo": 8.9
     }
    },
    {
-    "pj": 10,
-    "pace": 18.9,
-    "ortg": 104.8,
-    "drtg": 111.5,
+    "pj": 11,
+    "pace": 19,
+    "ortg": 103.9,
+    "drtg": 117,
     "ctxFavor": {
-     "contraataque": 1.7,
-     "pintura": 9.2,
-     "segundaOportunidad": 1.1,
-     "banquillo": 8.4
+     "contraataque": 1.5,
+     "pintura": 9.5,
+     "segundaOportunidad": 1,
+     "banquillo": 8.1
     },
     "ctxContra": {
-     "contraataque": 0.6,
-     "pintura": 8.2,
-     "segundaOportunidad": 1.1,
-     "banquillo": 9.5
+     "contraataque": 0.7,
+     "pintura": 8.5,
+     "segundaOportunidad": 1,
+     "banquillo": 10.5
     }
    },
    {
-    "pj": 10,
-    "pace": 17.2,
-    "ortg": 112.5,
-    "drtg": 101.4,
+    "pj": 11,
+    "pace": 17.4,
+    "ortg": 116.5,
+    "drtg": 98.7,
     "ctxFavor": {
      "contraataque": 0.5,
-     "pintura": 8,
+     "pintura": 7.8,
      "segundaOportunidad": 2.3,
-     "banquillo": 6.3
+     "banquillo": 6.5
     },
     "ctxContra": {
-     "contraataque": 0.8,
-     "pintura": 7.8,
-     "segundaOportunidad": 1.6,
-     "banquillo": 7.2
+     "contraataque": 0.7,
+     "pintura": 7.5,
+     "segundaOportunidad": 1.5,
+     "banquillo": 7.5
     }
    }
   ]
@@ -706,75 +706,75 @@
   "equipo": "INVEREADY ASKATUAK GIPUZKOA",
   "porCuarto": [
    {
-    "pj": 10,
+    "pj": 11,
     "pace": 18.1,
-    "ortg": 117.7,
-    "drtg": 117.2,
+    "ortg": 115.2,
+    "drtg": 118.9,
     "ctxFavor": {
-     "contraataque": 1,
-     "pintura": 8.6,
-     "segundaOportunidad": 2,
-     "banquillo": 5.8
+     "contraataque": 0.9,
+     "pintura": 8.7,
+     "segundaOportunidad": 2.2,
+     "banquillo": 5.5
     },
     "ctxContra": {
      "contraataque": 1.6,
-     "pintura": 9.6,
-     "segundaOportunidad": 3.4,
-     "banquillo": 7.4
+     "pintura": 10.4,
+     "segundaOportunidad": 3.3,
+     "banquillo": 8
     }
    },
    {
-    "pj": 10,
-    "pace": 18.6,
-    "ortg": 100.2,
-    "drtg": 133.8,
+    "pj": 11,
+    "pace": 18.8,
+    "ortg": 94.4,
+    "drtg": 131.9,
     "ctxFavor": {
-     "contraataque": 0.6,
-     "pintura": 8,
-     "segundaOportunidad": 1.8,
-     "banquillo": 9.5
+     "contraataque": 0.7,
+     "pintura": 7.8,
+     "segundaOportunidad": 1.6,
+     "banquillo": 8.9
     },
     "ctxContra": {
-     "contraataque": 2,
-     "pintura": 9.6,
-     "segundaOportunidad": 2.7,
+     "contraataque": 1.8,
+     "pintura": 9.5,
+     "segundaOportunidad": 2.5,
      "banquillo": 10.4
     }
    },
    {
-    "pj": 10,
+    "pj": 11,
     "pace": 18,
-    "ortg": 102.2,
-    "drtg": 120.9,
+    "ortg": 99.3,
+    "drtg": 127,
     "ctxFavor": {
-     "contraataque": 0.8,
-     "pintura": 7.6,
-     "segundaOportunidad": 1.6,
-     "banquillo": 7
-    },
-    "ctxContra": {
-     "contraataque": 1.5,
-     "pintura": 8.8,
-     "segundaOportunidad": 2.3,
-     "banquillo": 9.4
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 18.7,
-    "ortg": 91.9,
-    "drtg": 106.3,
-    "ctxFavor": {
-     "contraataque": 1,
-     "pintura": 6.2,
+     "contraataque": 0.7,
+     "pintura": 7.5,
      "segundaOportunidad": 1.9,
      "banquillo": 6.6
     },
     "ctxContra": {
-     "contraataque": 1,
-     "pintura": 7.2,
+     "contraataque": 1.7,
+     "pintura": 9.3,
+     "segundaOportunidad": 2.1,
+     "banquillo": 9.9
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 18.5,
+    "ortg": 88.2,
+    "drtg": 104.4,
+    "ctxFavor": {
+     "contraataque": 0.9,
+     "pintura": 6.2,
      "segundaOportunidad": 1.9,
-     "banquillo": 7.4
+     "banquillo": 6.2
+    },
+    "ctxContra": {
+     "contraataque": 0.9,
+     "pintura": 7.1,
+     "segundaOportunidad": 1.9,
+     "banquillo": 7.8
     }
    }
   ]
@@ -784,75 +784,75 @@
   "equipo": "MOVISTAR ESTUDIANTES",
   "porCuarto": [
    {
-    "pj": 10,
+    "pj": 11,
     "pace": 19.3,
-    "ortg": 98.1,
-    "drtg": 103.5,
+    "ortg": 102.5,
+    "drtg": 101.3,
     "ctxFavor": {
-     "contraataque": 2.7,
-     "pintura": 7.2,
-     "segundaOportunidad": 2.2,
-     "banquillo": 9.9
+     "contraataque": 2.6,
+     "pintura": 8,
+     "segundaOportunidad": 2,
+     "banquillo": 10.1
     },
     "ctxContra": {
-     "contraataque": 1.2,
-     "pintura": 9.2,
+     "contraataque": 1.1,
+     "pintura": 8.9,
      "segundaOportunidad": 1.7,
-     "banquillo": 8.7
+     "banquillo": 9
     }
    },
    {
-    "pj": 10,
-    "pace": 19.3,
-    "ortg": 101.2,
-    "drtg": 100.5,
+    "pj": 11,
+    "pace": 19.4,
+    "ortg": 102.6,
+    "drtg": 98.8,
     "ctxFavor": {
-     "contraataque": 2,
-     "pintura": 9.2,
-     "segundaOportunidad": 2.1,
+     "contraataque": 1.8,
+     "pintura": 9.5,
+     "segundaOportunidad": 2.3,
+     "banquillo": 11.8
+    },
+    "ctxContra": {
+     "contraataque": 1.2,
+     "pintura": 9.6,
+     "segundaOportunidad": 2.4,
+     "banquillo": 8.6
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 19.7,
+    "ortg": 121.6,
+    "drtg": 88.6,
+    "ctxFavor": {
+     "contraataque": 1.2,
+     "pintura": 8.7,
+     "segundaOportunidad": 2.5,
+     "banquillo": 15.2
+    },
+    "ctxContra": {
+     "contraataque": 1,
+     "pintura": 6.9,
+     "segundaOportunidad": 1,
+     "banquillo": 8.5
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 19.3,
+    "ortg": 113.9,
+    "drtg": 82.3,
+    "ctxFavor": {
+     "contraataque": 0.8,
+     "pintura": 7.6,
+     "segundaOportunidad": 2.2,
      "banquillo": 11
     },
     "ctxContra": {
-     "contraataque": 1.1,
-     "pintura": 9.8,
-     "segundaOportunidad": 1.9,
-     "banquillo": 9.2
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 19.6,
-    "ortg": 124.6,
-    "drtg": 85.5,
-    "ctxFavor": {
-     "contraataque": 1.1,
-     "pintura": 9,
-     "segundaOportunidad": 2.1,
-     "banquillo": 16.2
-    },
-    "ctxContra": {
-     "contraataque": 0.9,
-     "pintura": 6.8,
-     "segundaOportunidad": 1.1,
-     "banquillo": 7.3
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 19.3,
-    "ortg": 116.2,
-    "drtg": 81.4,
-    "ctxFavor": {
-     "contraataque": 0.9,
+     "contraataque": 1.3,
      "pintura": 7.6,
-     "segundaOportunidad": 2,
-     "banquillo": 11.5
-    },
-    "ctxContra": {
-     "contraataque": 1.2,
-     "pintura": 7,
      "segundaOportunidad": 1.7,
-     "banquillo": 7.7
+     "banquillo": 8.1
     }
    }
   ]
@@ -862,75 +862,75 @@
   "equipo": "INSOLAC CAJA 87",
   "porCuarto": [
    {
-    "pj": 10,
-    "pace": 17.4,
-    "ortg": 105.7,
+    "pj": 11,
+    "pace": 17.3,
+    "ortg": 103.2,
     "drtg": 100.2,
     "ctxFavor": {
-     "contraataque": 0.4,
-     "pintura": 7.6,
-     "segundaOportunidad": 0.9,
-     "banquillo": 8.1
+     "contraataque": 0.5,
+     "pintura": 7.5,
+     "segundaOportunidad": 0.8,
+     "banquillo": 7.5
     },
     "ctxContra": {
-     "contraataque": 1.2,
-     "pintura": 9.4,
-     "segundaOportunidad": 2.6,
+     "contraataque": 1.1,
+     "pintura": 9.1,
+     "segundaOportunidad": 3.1,
      "banquillo": 4.7
     }
    },
    {
-    "pj": 10,
-    "pace": 18.3,
-    "ortg": 105.5,
-    "drtg": 108.2,
+    "pj": 11,
+    "pace": 18.2,
+    "ortg": 104.8,
+    "drtg": 107.7,
     "ctxFavor": {
      "contraataque": 0.4,
-     "pintura": 8.8,
-     "segundaOportunidad": 2.8,
-     "banquillo": 8.1
+     "pintura": 8.9,
+     "segundaOportunidad": 2.7,
+     "banquillo": 8.3
     },
     "ctxContra": {
-     "contraataque": 0.8,
-     "pintura": 7.6,
-     "segundaOportunidad": 2.7,
-     "banquillo": 7.5
+     "contraataque": 1,
+     "pintura": 7.5,
+     "segundaOportunidad": 2.6,
+     "banquillo": 7.9
     }
    },
    {
-    "pj": 10,
-    "pace": 18.3,
-    "ortg": 98.9,
-    "drtg": 110.1,
+    "pj": 11,
+    "pace": 18,
+    "ortg": 100.3,
+    "drtg": 105.5,
     "ctxFavor": {
-     "contraataque": 0.4,
-     "pintura": 7.2,
-     "segundaOportunidad": 2.7,
-     "banquillo": 7.9
+     "contraataque": 0.5,
+     "pintura": 6.9,
+     "segundaOportunidad": 2.5,
+     "banquillo": 8.7
     },
     "ctxContra": {
      "contraataque": 0.2,
-     "pintura": 8.8,
-     "segundaOportunidad": 1.7,
-     "banquillo": 10
+     "pintura": 8.4,
+     "segundaOportunidad": 1.5,
+     "banquillo": 9.2
     }
    },
    {
-    "pj": 10,
+    "pj": 11,
     "pace": 17.9,
-    "ortg": 115.7,
-    "drtg": 109,
+    "ortg": 111,
+    "drtg": 110,
     "ctxFavor": {
-     "contraataque": 0.6,
-     "pintura": 6.8,
+     "contraataque": 0.5,
+     "pintura": 6.5,
      "segundaOportunidad": 2,
-     "banquillo": 9.4
+     "banquillo": 8.5
     },
     "ctxContra": {
-     "contraataque": 1.2,
+     "contraataque": 1.3,
      "pintura": 8.4,
-     "segundaOportunidad": 1,
-     "banquillo": 5.5
+     "segundaOportunidad": 0.9,
+     "banquillo": 5.9
     }
    }
   ]
@@ -940,75 +940,75 @@
   "equipo": "CLUB OURENSE BALONCESTO",
   "porCuarto": [
    {
-    "pj": 10,
+    "pj": 11,
     "pace": 18.9,
-    "ortg": 115.1,
-    "drtg": 101.1,
+    "ortg": 113.8,
+    "drtg": 100.2,
+    "ctxFavor": {
+     "contraataque": 1.5,
+     "pintura": 10,
+     "segundaOportunidad": 2.3,
+     "banquillo": 6.6
+    },
+    "ctxContra": {
+     "contraataque": 2.2,
+     "pintura": 9.1,
+     "segundaOportunidad": 1.8,
+     "banquillo": 6.6
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 18.8,
+    "ortg": 107.4,
+    "drtg": 102.4,
     "ctxFavor": {
      "contraataque": 1.6,
-     "pintura": 10.4,
-     "segundaOportunidad": 2.1,
-     "banquillo": 6.3
+     "pintura": 7.6,
+     "segundaOportunidad": 1.5,
+     "banquillo": 7.5
     },
     "ctxContra": {
-     "contraataque": 1.7,
-     "pintura": 9,
-     "segundaOportunidad": 1.6,
-     "banquillo": 6.3
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 18.9,
-    "ortg": 109.6,
-    "drtg": 98.9,
-    "ctxFavor": {
-     "contraataque": 1.8,
-     "pintura": 7.2,
-     "segundaOportunidad": 1.3,
-     "banquillo": 7.8
-    },
-    "ctxContra": {
-     "contraataque": 3.2,
-     "pintura": 10,
+     "contraataque": 2.9,
+     "pintura": 9.6,
      "segundaOportunidad": 2.2,
-     "banquillo": 9.3
+     "banquillo": 9.9
     }
    },
    {
-    "pj": 10,
-    "pace": 18.7,
-    "ortg": 112.2,
+    "pj": 11,
+    "pace": 18.6,
+    "ortg": 110.2,
     "drtg": 104.5,
     "ctxFavor": {
-     "contraataque": 0.9,
-     "pintura": 8.4,
+     "contraataque": 0.8,
+     "pintura": 8.2,
      "segundaOportunidad": 2.3,
-     "banquillo": 7.8
+     "banquillo": 7.5
     },
     "ctxContra": {
-     "contraataque": 1.5,
-     "pintura": 6.8,
-     "segundaOportunidad": 2.2,
-     "banquillo": 6.2
+     "contraataque": 1.4,
+     "pintura": 6.9,
+     "segundaOportunidad": 2,
+     "banquillo": 6.7
     }
    },
    {
-    "pj": 10,
-    "pace": 18.5,
-    "ortg": 104.4,
-    "drtg": 118.4,
+    "pj": 11,
+    "pace": 18.4,
+    "ortg": 106.5,
+    "drtg": 119.5,
     "ctxFavor": {
-     "contraataque": 1.2,
-     "pintura": 7.6,
+     "contraataque": 1.1,
+     "pintura": 7.3,
      "segundaOportunidad": 1.7,
-     "banquillo": 8.5
+     "banquillo": 9.4
     },
     "ctxContra": {
-     "contraataque": 0.9,
-     "pintura": 10.2,
-     "segundaOportunidad": 1.9,
-     "banquillo": 9.3
+     "contraataque": 0.8,
+     "pintura": 10.4,
+     "segundaOportunidad": 2.1,
+     "banquillo": 9.9
     }
    }
   ]
@@ -1018,75 +1018,75 @@
   "equipo": "GRUPO URETA TIZONA BURGOS",
   "porCuarto": [
    {
-    "pj": 10,
+    "pj": 11,
     "pace": 19.2,
-    "ortg": 108.7,
-    "drtg": 119.6,
+    "ortg": 110.2,
+    "drtg": 119.1,
     "ctxFavor": {
-     "contraataque": 1.9,
-     "pintura": 8.2,
-     "segundaOportunidad": 2.3,
-     "banquillo": 7.5
-    },
-    "ctxContra": {
-     "contraataque": 1.8,
-     "pintura": 10.6,
-     "segundaOportunidad": 2.5,
-     "banquillo": 9
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 20.1,
-    "ortg": 108.5,
-    "drtg": 108.9,
-    "ctxFavor": {
-     "contraataque": 2.7,
-     "pintura": 10.2,
+     "contraataque": 1.7,
+     "pintura": 7.8,
      "segundaOportunidad": 2.1,
-     "banquillo": 9.7
+     "banquillo": 7.9
     },
     "ctxContra": {
      "contraataque": 1.6,
-     "pintura": 9.4,
-     "segundaOportunidad": 1.3,
-     "banquillo": 9.1
+     "pintura": 10.2,
+     "segundaOportunidad": 2.3,
+     "banquillo": 9.2
     }
    },
    {
-    "pj": 10,
+    "pj": 11,
     "pace": 19.9,
-    "ortg": 110.4,
-    "drtg": 108.3,
+    "ortg": 112,
+    "drtg": 110.2,
     "ctxFavor": {
-     "contraataque": 1.5,
-     "pintura": 11.4,
-     "segundaOportunidad": 2.1,
-     "banquillo": 9.6
+     "contraataque": 2.5,
+     "pintura": 9.8,
+     "segundaOportunidad": 2.2,
+     "banquillo": 9.8
     },
     "ctxContra": {
-     "contraataque": 1.4,
-     "pintura": 8,
-     "segundaOportunidad": 2.4,
-     "banquillo": 7.3
+     "contraataque": 1.5,
+     "pintura": 9.1,
+     "segundaOportunidad": 1.2,
+     "banquillo": 9.8
     }
    },
    {
-    "pj": 10,
-    "pace": 19.4,
-    "ortg": 104.2,
-    "drtg": 107.9,
+    "pj": 11,
+    "pace": 19.8,
+    "ortg": 111.2,
+    "drtg": 111.9,
     "ctxFavor": {
      "contraataque": 1.4,
-     "pintura": 10,
-     "segundaOportunidad": 2.4,
-     "banquillo": 6.9
+     "pintura": 11.1,
+     "segundaOportunidad": 1.9,
+     "banquillo": 9.5
     },
     "ctxContra": {
-     "contraataque": 1,
-     "pintura": 8.4,
-     "segundaOportunidad": 2,
-     "banquillo": 8.3
+     "contraataque": 1.3,
+     "pintura": 8.2,
+     "segundaOportunidad": 2.8,
+     "banquillo": 6.9
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 19.5,
+    "ortg": 106,
+    "drtg": 106.7,
+    "ctxFavor": {
+     "contraataque": 1.3,
+     "pintura": 9.5,
+     "segundaOportunidad": 2.2,
+     "banquillo": 7
+    },
+    "ctxContra": {
+     "contraataque": 0.9,
+     "pintura": 8.2,
+     "segundaOportunidad": 1.8,
+     "banquillo": 8.2
     }
    }
   ]
@@ -1096,75 +1096,75 @@
   "equipo": "CAJASIETE GRAN CANARIA",
   "porCuarto": [
    {
-    "pj": 10,
+    "pj": 11,
     "pace": 19.1,
-    "ortg": 121.3,
-    "drtg": 101,
+    "ortg": 120.1,
+    "drtg": 102.7,
     "ctxFavor": {
-     "contraataque": 1,
-     "pintura": 10.6,
-     "segundaOportunidad": 2.5,
-     "banquillo": 8.6
+     "contraataque": 0.9,
+     "pintura": 10.9,
+     "segundaOportunidad": 2.3,
+     "banquillo": 8.3
     },
     "ctxContra": {
-     "contraataque": 0.6,
-     "pintura": 8.2,
-     "segundaOportunidad": 3.3,
-     "banquillo": 8.3
+     "contraataque": 0.7,
+     "pintura": 8.4,
+     "segundaOportunidad": 3.5,
+     "banquillo": 8.4
     }
    },
    {
-    "pj": 10,
-    "pace": 19.3,
-    "ortg": 110.3,
-    "drtg": 95.7,
+    "pj": 11,
+    "pace": 19.4,
+    "ortg": 111.1,
+    "drtg": 95.5,
+    "ctxFavor": {
+     "contraataque": 1.5,
+     "pintura": 11.1,
+     "segundaOportunidad": 1.8,
+     "banquillo": 9.9
+    },
+    "ctxContra": {
+     "contraataque": 0.5,
+     "pintura": 7.1,
+     "segundaOportunidad": 2,
+     "banquillo": 8.5
+    }
+   },
+   {
+    "pj": 11,
+    "pace": 19.7,
+    "ortg": 117,
+    "drtg": 102.2,
     "ctxFavor": {
      "contraataque": 1.6,
-     "pintura": 10.6,
-     "segundaOportunidad": 2,
-     "banquillo": 9.7
-    },
-    "ctxContra": {
-     "contraataque": 0.6,
-     "pintura": 7,
-     "segundaOportunidad": 2,
-     "banquillo": 8.9
-    }
-   },
-   {
-    "pj": 10,
-    "pace": 19.8,
-    "ortg": 118.8,
-    "drtg": 103.2,
-    "ctxFavor": {
-     "contraataque": 1.8,
-     "pintura": 8.4,
+     "pintura": 8.5,
      "segundaOportunidad": 1.5,
-     "banquillo": 12
+     "banquillo": 11.5
     },
     "ctxContra": {
-     "contraataque": 1.2,
-     "pintura": 7.4,
+     "contraataque": 1.3,
+     "pintura": 7.5,
      "segundaOportunidad": 1.8,
-     "banquillo": 9.3
+     "banquillo": 9.1
     }
    },
    {
-    "pj": 10,
-    "pace": 19,
-    "ortg": 126.1,
-    "drtg": 99.5,
+    "pj": 11,
+    "pace": 19.1,
+    "ortg": 126,
+    "drtg": 98.4,
     "ctxFavor": {
      "contraataque": 1.8,
-     "pintura": 10.4,
-     "segundaOportunidad": 2.2,
-     "banquillo": 11.8
+     "pintura": 10,
+     "segundaOportunidad": 2,
+     "banquillo": 11.6
     },
     "ctxContra": {
-     "contraataque": 1,
-     "pintura": 8.8,
-     "segundaOportunidad": 2.3,
-     "banquillo": 7.9
+     "contraataque": 1.3,
+     "pintura": 8.7,
+     "segundaOportunidad": 2.5,
+     "banquillo": 7.4
     }
    }
   ]
@@ -1174,75 +1174,75 @@
   "equipo": "ALIMERKA OVIEDO BALONCESTO",
   "porCuarto": [
    {
-    "pj": 10,
-    "pace": 18.6,
-    "ortg": 99.8,
-    "drtg": 99.2,
+    "pj": 11,
+    "pace": 18.5,
+    "ortg": 99.4,
+    "drtg": 100.8,
     "ctxFavor": {
-     "contraataque": 2,
-     "pintura": 6.6,
-     "segundaOportunidad": 2.2,
+     "contraataque": 1.8,
+     "pintura": 6.4,
+     "segundaOportunidad": 2.3,
      "banquillo": 6.5
     },
     "ctxContra": {
-     "contraataque": 0.7,
-     "pintura": 9.6,
-     "segundaOportunidad": 2.7,
-     "banquillo": 6.3
+     "contraataque": 0.8,
+     "pintura": 10.4,
+     "segundaOportunidad": 2.5,
+     "banquillo": 5.9
     }
    },
    {
-    "pj": 10,
-    "pace": 18.9,
-    "ortg": 107.1,
-    "drtg": 107.2,
+    "pj": 11,
+    "pace": 18.7,
+    "ortg": 110.1,
+    "drtg": 111.6,
     "ctxFavor": {
      "contraataque": 0.4,
-     "pintura": 7,
+     "pintura": 6.9,
      "segundaOportunidad": 2.6,
-     "banquillo": 8.6
+     "banquillo": 9.3
     },
     "ctxContra": {
-     "contraataque": 1.4,
-     "pintura": 10.8,
-     "segundaOportunidad": 2.1,
-     "banquillo": 8.1
+     "contraataque": 1.8,
+     "pintura": 11.1,
+     "segundaOportunidad": 1.9,
+     "banquillo": 8.3
     }
    },
    {
-    "pj": 10,
+    "pj": 11,
     "pace": 18.2,
-    "ortg": 102.7,
-    "drtg": 115.8,
+    "ortg": 97.6,
+    "drtg": 118,
     "ctxFavor": {
-     "contraataque": 0.9,
-     "pintura": 7.2,
-     "segundaOportunidad": 1.2,
-     "banquillo": 9.2
+     "contraataque": 0.8,
+     "pintura": 6.7,
+     "segundaOportunidad": 1.4,
+     "banquillo": 8.8
     },
     "ctxContra": {
      "contraataque": 2.3,
-     "pintura": 8.4,
-     "segundaOportunidad": 1.8,
-     "banquillo": 9
+     "pintura": 8.5,
+     "segundaOportunidad": 1.6,
+     "banquillo": 8.7
     }
    },
    {
-    "pj": 10,
-    "pace": 18.9,
-    "ortg": 104.8,
-    "drtg": 111.9,
+    "pj": 11,
+    "pace": 19.1,
+    "ortg": 105.4,
+    "drtg": 109.9,
     "ctxFavor": {
-     "contraataque": 0.6,
-     "pintura": 8.8,
-     "segundaOportunidad": 1.8,
-     "banquillo": 7.9
+     "contraataque": 0.5,
+     "pintura": 8.4,
+     "segundaOportunidad": 1.6,
+     "banquillo": 8.2
     },
     "ctxContra": {
-     "contraataque": 0.8,
-     "pintura": 10.6,
-     "segundaOportunidad": 2.7,
-     "banquillo": 9.9
+     "contraataque": 0.7,
+     "pintura": 10,
+     "segundaOportunidad": 2.5,
+     "banquillo": 9.4
     }
    }
   ]
@@ -1252,75 +1252,75 @@
   "equipo": "GRUPO ALEGA CANTABRIA",
   "porCuarto": [
    {
-    "pj": 10,
-    "pace": 19.1,
-    "ortg": 103,
-    "drtg": 103.5,
+    "pj": 11,
+    "pace": 19.2,
+    "ortg": 101,
+    "drtg": 101.2,
     "ctxFavor": {
-     "contraataque": 2.4,
+     "contraataque": 2.2,
      "pintura": 9.6,
-     "segundaOportunidad": 1.4,
-     "banquillo": 6.6
+     "segundaOportunidad": 1.3,
+     "banquillo": 6.5
     },
     "ctxContra": {
-     "contraataque": 1.9,
-     "pintura": 9.6,
-     "segundaOportunidad": 1.8,
-     "banquillo": 9.1
+     "contraataque": 1.7,
+     "pintura": 9.5,
+     "segundaOportunidad": 1.6,
+     "banquillo": 9
     }
    },
    {
-    "pj": 10,
-    "pace": 19.5,
-    "ortg": 109.1,
-    "drtg": 102.1,
+    "pj": 11,
+    "pace": 19.8,
+    "ortg": 109.9,
+    "drtg": 102.8,
     "ctxFavor": {
-     "contraataque": 1.5,
-     "pintura": 8.6,
+     "contraataque": 1.6,
+     "pintura": 8.4,
      "segundaOportunidad": 2.6,
-     "banquillo": 9.6
+     "banquillo": 8.9
     },
     "ctxContra": {
-     "contraataque": 1.2,
-     "pintura": 8.2,
-     "segundaOportunidad": 3.2,
-     "banquillo": 7.3
+     "contraataque": 1.5,
+     "pintura": 8.9,
+     "segundaOportunidad": 3.1,
+     "banquillo": 8
     }
    },
    {
-    "pj": 10,
-    "pace": 18,
-    "ortg": 128.1,
-    "drtg": 102.6,
+    "pj": 11,
+    "pace": 18.1,
+    "ortg": 127.3,
+    "drtg": 99.8,
     "ctxFavor": {
-     "contraataque": 1.5,
-     "pintura": 6.8,
-     "segundaOportunidad": 2.4,
-     "banquillo": 8
+     "contraataque": 1.4,
+     "pintura": 6.5,
+     "segundaOportunidad": 2.2,
+     "banquillo": 8.5
     },
     "ctxContra": {
-     "contraataque": 1.2,
+     "contraataque": 1.1,
      "pintura": 8.4,
      "segundaOportunidad": 1.6,
      "banquillo": 7.7
     }
    },
    {
-    "pj": 10,
-    "pace": 18.7,
-    "ortg": 96.6,
-    "drtg": 108.1,
+    "pj": 11,
+    "pace": 18.9,
+    "ortg": 98.5,
+    "drtg": 109.4,
     "ctxFavor": {
-     "contraataque": 1,
-     "pintura": 6.2,
+     "contraataque": 0.9,
+     "pintura": 6.5,
      "segundaOportunidad": 0.4,
-     "banquillo": 8.9
+     "banquillo": 9
     },
     "ctxContra": {
-     "contraataque": 1.2,
-     "pintura": 7.8,
-     "segundaOportunidad": 2.4,
-     "banquillo": 9.9
+     "contraataque": 1.1,
+     "pintura": 8,
+     "segundaOportunidad": 2.5,
+     "banquillo": 9.5
     }
    }
   ]
@@ -1408,75 +1408,75 @@
   "equipo": "TALIS MENORCA",
   "porCuarto": [
    {
-    "pj": 1,
-    "pace": 17,
-    "ortg": 94.3,
-    "drtg": 83.9,
+    "pj": 2,
+    "pace": 17.8,
+    "ortg": 92.7,
+    "drtg": 92.3,
     "ctxFavor": {
-     "contraataque": 0,
-     "pintura": 6,
-     "segundaOportunidad": 2,
-     "banquillo": 5
-    },
-    "ctxContra": {
-     "contraataque": 2,
-     "pintura": 12,
-     "segundaOportunidad": 0,
-     "banquillo": 2
-    }
-   },
-   {
-    "pj": 1,
-    "pace": 15.9,
-    "ortg": 100.8,
-    "drtg": 137.8,
-    "ctxFavor": {
-     "contraataque": 0,
-     "pintura": 4,
-     "segundaOportunidad": 0,
-     "banquillo": 7
-    },
-    "ctxContra": {
-     "contraataque": 0,
-     "pintura": 12,
-     "segundaOportunidad": 2,
-     "banquillo": 10
-    }
-   },
-   {
-    "pj": 1,
-    "pace": 19.5,
-    "ortg": 107.6,
-    "drtg": 86.6,
-    "ctxFavor": {
-     "contraataque": 2,
-     "pintura": 10,
-     "segundaOportunidad": 0,
-     "banquillo": 2
-    },
-    "ctxContra": {
-     "contraataque": 0,
+     "contraataque": 3.5,
      "pintura": 8,
-     "segundaOportunidad": 0,
+     "segundaOportunidad": 3,
+     "banquillo": 7.5
+    },
+    "ctxContra": {
+     "contraataque": 1,
+     "pintura": 9,
+     "segundaOportunidad": 2,
      "banquillo": 6
     }
    },
    {
-    "pj": 1,
-    "pace": 18.2,
-    "ortg": 137.4,
-    "drtg": 74.1,
+    "pj": 2,
+    "pace": 17.3,
+    "ortg": 121.7,
+    "drtg": 109.7,
     "ctxFavor": {
-     "contraataque": 2,
-     "pintura": 6,
+     "contraataque": 0,
+     "pintura": 5,
+     "segundaOportunidad": 1,
+     "banquillo": 11.5
+    },
+    "ctxContra": {
+     "contraataque": 0,
+     "pintura": 12,
+     "segundaOportunidad": 3,
+     "banquillo": 7.5
+    }
+   },
+   {
+    "pj": 2,
+    "pace": 18.4,
+    "ortg": 106.2,
+    "drtg": 88,
+    "ctxFavor": {
+     "contraataque": 1,
+     "pintura": 9,
      "segundaOportunidad": 0,
      "banquillo": 7
     },
     "ctxContra": {
      "contraataque": 0,
-     "pintura": 6,
-     "segundaOportunidad": 0,
-     "banquillo": 4
+     "pintura": 7,
+     "segundaOportunidad": 1,
+     "banquillo": 5
+    }
+   },
+   {
+    "pj": 2,
+    "pace": 17.9,
+    "ortg": 134.4,
+    "drtg": 102.5,
+    "ctxFavor": {
+     "contraataque": 1,
+     "pintura": 9,
+     "segundaOportunidad": 2,
+     "banquillo": 11.5
+    },
+    "ctxContra": {
+     "contraataque": 0,
+     "pintura": 5,
+     "segundaOportunidad": 1,
+     "banquillo": 11
     }
    }
   ]
